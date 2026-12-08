@@ -26,6 +26,7 @@ Firmware, Embedded Software and Digital Design.
         <td width="50%" valign="top">
             <h3>Local LLMs</h3>
             <ul>
+                <li><a href="https://github.com/embed-dsp/ed_capy_flash">ed_capy_flash</a></li>
                 <li><a href="https://github.com/embed-dsp/ed_basalt">ed_basalt</a></li>
                 <li><a href="https://github.com/embed-dsp/ed_llama.cpp">ed_llama.cpp</a></li>
                 <li><a href="https://github.com/embed-dsp/ed_llama-swap">ed_llama-swap</a></li>
